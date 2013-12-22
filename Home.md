@@ -1,1 +1,3 @@
-Welcome to the opencvsharp wiki!
+Welcome to the OpenCvSharp wiki!
+
+* [[When Error Occurs]]
