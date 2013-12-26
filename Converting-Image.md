@@ -1,4 +1,4 @@
-### IplImage ⇔ Bitmap
+### IplImage ⇔ Bitmap (GDI+)
 ```c#
 IplImage ipl = new IplImage("foo.png", LoadMode.Color);
 
@@ -8,7 +8,7 @@ Bitmap bitmap = BitmapConverter.ToBitmap(ipl);
 IplImage ipl2 = BitmapConverter.ToIplImage(bitmap);
 ```
 
-### IplImage ⇔ WriteableBitmap
+### IplImage ⇔ WriteableBitmap (WPF)
 ```c#
 // using OpenCvSharp.Extensions;
 
