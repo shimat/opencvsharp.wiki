@@ -8,7 +8,7 @@ Bitmap bitmap = BitmapConverter.ToBitmap(ipl);
 IplImage ipl2 = BitmapConverter.ToIplImage(bitmap);
 ```
 
-### IplImage ⇔ WriteableImage
+### IplImage ⇔ WriteableBitmap
 ```c#
 // using OpenCvSharp.Extensions;
 
