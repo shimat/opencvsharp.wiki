@@ -15,4 +15,5 @@ Welcome to the OpenCvSharp Wiki!
 * Wrapper Features
     * 
 * Other
+    * [[Blob]]
     * [[When Error Occurs]]
