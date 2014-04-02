@@ -21,6 +21,11 @@ Get sample programs from the [release page](https://github.com/shimat/opencvshar
     * [[[C] Blob Extraction]]
 
 #### C++ API
+C++ API samples depend on **OpenCvSharp.CPlusPlus.dll**.
+```c#
+using OpenCvSharp.CPlusPlus;
+```
+
 * [[[Cpp] Accessing Pixel]]
 * [[[Cpp] Solve Equation]]
 * [[[Cpp] SIFT & SURF]]
