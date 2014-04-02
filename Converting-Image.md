@@ -1,3 +1,12 @@
+BitmapConverter and WriteableBitmapConverter provide image converting methods. 
+
+### Requirements
+1. Add a reference to OpenCvSharp.Extensions.dll. 
+2. Write the code below:
+```c#
+using OpenCvSharp.Extensions;
+```
+
 ### IplImage ⇔ Bitmap (GDI+)
 ```c#
 IplImage ipl = new IplImage("foo.png", LoadMode.Color);
