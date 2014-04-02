@@ -8,7 +8,8 @@ Welcome to the OpenCvSharp Wiki!
 * [[Debugger Visualizer]]
 
 ### Samples
-You can get sample programs from the [release page](https://github.com/shimat/opencvsharp/releases).
+Get sample programs from the [release page](https://github.com/shimat/opencvsharp/releases).
+#### C API
 * Image 
     * [[Accessing Pixel]]
     * [[Converting Image]]
@@ -18,3 +19,5 @@ You can get sample programs from the [release page](https://github.com/shimat/op
 * Other
     * [[Blob]]
     * [[When Error Occurs]]
+
+#### C++ API
