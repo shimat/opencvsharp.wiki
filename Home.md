@@ -25,4 +25,5 @@ using OpenCvSharp.CPlusPlus;
 * [[[Cpp] Accessing Pixel]]
 * [[[Cpp] Converting Image]]
 * [[[Cpp] Solve Equation]]
+* [[[Cpp] Capturing Video]]
 * [[[Cpp] SIFT & SURF]]
