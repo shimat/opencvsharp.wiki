@@ -29,7 +29,7 @@ foreach (var list in facetList)
     var before = list.Last(); 
     foreach (var p in list)
     {
-        vonoroi.Line(before, p, new CvColor(64, 255, 128), 1);
+        vonoroi.Line(before, p, new Scalar(128, 255, 64), 1);
         before = p;
     }
 }
@@ -46,6 +46,6 @@ foreach (var edge in edgeList)
 {
     var p1 = new Point(edge.Item0, edge.Item1);
     var p2 = new Point(edge.Item2, edge.Item3);
-    delaunay.Line(p1, p2, new CvColor(64, 255, 128), 1);
+    delaunay.Line(p1, p2, new Scalar(128, 255, 64), 1);
 }
 ```
