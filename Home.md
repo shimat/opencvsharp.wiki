@@ -3,6 +3,7 @@ Welcome to the OpenCvSharp Wiki!
 ### Tutorials
 * [[Tutorial for Windows]]
 * [[Tutorial for Unix]]
+* [[When Error Occurs]]
 
 ### Features
 * [[Debugger Visualizer]]
@@ -11,13 +12,12 @@ Welcome to the OpenCvSharp Wiki!
 Get sample programs from the [release page](https://github.com/shimat/opencvsharp/releases).
 #### C API
 * Image 
-    * [[Accessing Pixel]]
-    * [[Converting Image]]
-    * [[Display IplImage in PictureBox]]
+    * [[[C] Accessing Pixel]]
+    * [[[C] Converting Image]]
+    * [[[C] Display IplImage in PictureBox]]
 * Wrapper Features
     * 
 * Other
-    * [[Blob]]
-    * [[When Error Occurs]]
+    * [[[C] Blob Extraction]]
 
 #### C++ API
