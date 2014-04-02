@@ -13,5 +13,6 @@ Mat x = new Mat();
 
 Cv2.Solve(a, y, x, MatrixDecomposition.LU);
 
+// => X1 = 4, X2 = 6
 Console.WriteLine("X1 = {0}, X2 = {1}", x.At<double>(0), x.At<double>(1));
 ```
