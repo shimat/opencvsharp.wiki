@@ -23,4 +23,4 @@ Get sample programs from the [release page](https://github.com/shimat/opencvshar
 #### C++ API
 * [[[Cpp] Accessing Pixel]]
 * [[[Cpp] Solve Equation]]
-* [[[Cpp] SIFT & SURF]]
+* [[[Cpp] SIFT and SURF]]
