@@ -21,3 +21,4 @@ Get sample programs from the [release page](https://github.com/shimat/opencvshar
     * [[[C] Blob Extraction]]
 
 #### C++ API
+* [[[Cpp] Accessing Pixel]]
