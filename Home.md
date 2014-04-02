@@ -27,5 +27,6 @@ using OpenCvSharp.CPlusPlus;
 ```
 
 * [[[Cpp] Accessing Pixel]]
+* [[[Cpp] Converting Image]]
 * [[[Cpp] Solve Equation]]
 * [[[Cpp] SIFT & SURF]]
