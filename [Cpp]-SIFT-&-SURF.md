@@ -48,7 +48,7 @@ DMatch[] matches = matcher.Match(descriptors1, descriptors2);
 Mat view = new Mat();
 Cv2.DrawMatches(src1, keypoints1, src2, keypoints2, matches, view);
 
-using (new Window("SIFT matching", WindowMode.AutoSize, view))
+using (new Window("SURF matching", WindowMode.AutoSize, view))
 {
     Cv2.WaitKey();
 }
