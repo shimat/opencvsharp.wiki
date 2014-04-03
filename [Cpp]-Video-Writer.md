@@ -4,7 +4,7 @@ VideoCapture capture = new VideoCapture(0);
 
 // Read movie frames and write them to VideoWriter 
 Size dsize = new Size(640, 480);
-using (VideoWriter writer = new VideoWriter(OutVideoFile, -1, capture.Fps, dsize))
+using (VideoWriter writer = new VideoWriter("out.avi", -1, capture.Fps, dsize))
 {
     Console.WriteLine("Converting each movie frames...");
     Mat frame = new Mat();
