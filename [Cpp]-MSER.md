@@ -6,7 +6,7 @@ using (Mat dst = src.Clone())
     Cv2.CvtColor(src, gray, ColorConversion.BgrToGray);
 
     MSER mser = new MSER();
-    Point[][] contours = mser.Run(gray, null);     // operator()
+    Point[][] contours = mser.Run(gray, null);   // MSER::operator()
     foreach (Point[] pts in contours)
     {
         CvColor color = CvColor.Random();
