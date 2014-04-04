@@ -28,4 +28,5 @@ using OpenCvSharp.CPlusPlus;
 * [[[Cpp] Subdiv2D]]
 * [[[Cpp] Capturing Video]]
 * [[[Cpp] Video Writer]]
+* [[[Cpp] MSER]]
 * [[[Cpp] SIFT & SURF]]
