@@ -44,16 +44,13 @@ var indexer = mat3.GetIndexer();
 
 for (int y = 0; y < mat.Height; y++)
 {    
-    for (int y = 0; y < mat.Height; y++)
+    for (int x = 0; x < mat.Width; x++)
     {
-        for (int x = 0; x < mat.Width; x++)
-        {
-            Vec3b color = indexer[y, x];
-            byte temp = color.Item0;
-            color.Item0 = color.Item2; // B <- R
-            color.Item2 = temp;        // R <- B
-            indexer[y, x] = color;
-        }
+        Vec3b color = indexer[y, x];
+        byte temp = color.Item0;
+        color.Item0 = color.Item2; // B <- R
+        color.Item2 = temp;        // R <- B
+        indexer[y, x] = color;
     }
 }
 ```
