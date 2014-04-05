@@ -39,7 +39,6 @@ for (int y = 0; y < mat.Height; y++)
 ```c#
 Mat mat = new Mat("lenna.png", LoadMode.Color);
 
-var indexer = mat.GetGenericIndexer<Vec3b>();
 for (int y = 0; y < mat.Height; y++)
 {
     MatOfByte3 mat3 = new MatOfByte3(mat);
