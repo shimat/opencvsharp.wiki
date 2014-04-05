@@ -39,10 +39,11 @@ for (int y = 0; y < mat.Height; y++)
 ```c#
 Mat mat = new Mat("lenna.png", LoadMode.Color);
 
+MatOfByte3 mat3 = new MatOfByte3(mat);
+var indexer = mat3.GetIndexer();
+
 for (int y = 0; y < mat.Height; y++)
-{
-    MatOfByte3 mat3 = new MatOfByte3(mat);
-    var indexer = mat3.GetIndexer();
+{    
     for (int y = 0; y < mat.Height; y++)
     {
         for (int x = 0; x < mat.Width; x++)
