@@ -23,13 +23,13 @@ Point2f[] facetCenters;
 subdiv.GetVoronoiFacetList(null, out facetList, out facetCenters);
 
 // Draws voronoi diagram
-Mat vonoroi = Mat.Zeros(Size, Size, MatType.CV_8UC3);
+Mat voronoi = Mat.Zeros(Size, Size, MatType.CV_8UC3);
 foreach (var list in facetList)
 {
     var before = list.Last(); 
     foreach (var p in list)
     {
-        vonoroi.Line(before, p, new Scalar(128, 255, 64), 1);
+        voronoi.Line(before, p, new Scalar(128, 255, 64), 1);
         before = p;
     }
 }
