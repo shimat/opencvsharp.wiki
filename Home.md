@@ -1,6 +1,7 @@
 Welcome to the OpenCvSharp Wiki!
 
 ### Tutorials
+* [[How to Install via NuGet]]
 * [[Tutorial for Windows]]
 * [[Tutorial for Unix]]
 * [[When Error Occurs]]
