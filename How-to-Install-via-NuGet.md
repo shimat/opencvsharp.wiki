@@ -2,9 +2,8 @@
 * http://schima.hatenablog.com/entry/2013/12/15/110513
 
 ### Nuget Packages
-**x64** - https://www.nuget.org/packages/OpenCvSharp-x64/
-
-**x86** - https://www.nuget.org/packages/OpenCvSharp-x86/
+* **x64** - https://www.nuget.org/packages/OpenCvSharp-x64/
+* **x86** - https://www.nuget.org/packages/OpenCvSharp-x86/
 
 The NuGet packages contain all native OpenCV libraries. You do not need to install OpenCV in advance.
 
