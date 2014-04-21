@@ -1,3 +1,4 @@
+```c#
 var gray = new Mat("lena.png", LoadMode.GrayScale);
 var brisk = new BRISK();
 
@@ -18,3 +19,4 @@ foreach (KeyPoint kpt in keypoints)
         color, 1, LineType.Link8, 0);
     }
 }
+```
