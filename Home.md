@@ -32,6 +32,7 @@ using OpenCvSharp.CPlusPlus;
 * [[[Cpp] Video Writer]]
 * [[[Cpp] Face Detection]]
 * [[[Cpp] BRISK]]
+* [[[Cpp] ORB & FREAK]]
 * [[[Cpp] Star Detector]]
 * [[[Cpp] MSER]]
 * [[[Cpp] SIFT & SURF]]
