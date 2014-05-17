@@ -9,6 +9,8 @@ using OpenCvSharp.Extensions;
 
 ### IplImage ⇔ Bitmap (GDI+)
 ```c#
+// using OpenCvSharp.Extensions;
+
 IplImage ipl = new IplImage("foo.png", LoadMode.Color);
 
 Bitmap bitmap = BitmapConverter.ToBitmap(ipl);
