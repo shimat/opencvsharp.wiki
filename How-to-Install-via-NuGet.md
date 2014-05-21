@@ -11,7 +11,7 @@ The NuGet packages contain all native OpenCV libraries. You do not need to insta
 Start Visual Studio (2012 or later). Create a new Console Application project. 
 
 ### Installing OpenCvSharp via Nuget
-Open the **Nuget Package Manager** and search '_OpenCvSharp_'.
+Open the **NuGet Package Manager** and search '_OpenCvSharp_'.
 
 ![NuGet Package Manager](https://raw.github.com/shimat/opencvsharp/master/web/img/how-to-install-via-nuget/nuget_package_manager.png)
 
