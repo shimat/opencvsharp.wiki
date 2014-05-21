@@ -15,7 +15,7 @@ Open the **Nuget Package Manager** and search '_OpenCvSharp_'.
 
 ![NuGet Package Manager](https://raw.github.com/shimat/opencvsharp/master/web/img/how-to-install-via-nuget/nuget_package_manager.png)
 
-You can also use the **Package Manager Console**. Type the following command.
+You can also use the **Package Manager Console**. Type in the following command.
 
 **x64**
 ```
