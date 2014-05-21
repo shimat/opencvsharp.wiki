@@ -23,7 +23,7 @@ PM> Install-Package OpenCvSharp-x64
 ```
 **x86**
 ```
-PM> Install-Package OpenCvSharp-x64 
+PM> Install-Package OpenCvSharp-x86
 ```
 
 ### Execution
