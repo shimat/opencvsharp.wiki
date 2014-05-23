@@ -3,6 +3,7 @@
 
 ### Nuget Packages
 Both x86 and x64 OS are supported.
+
 https://www.nuget.org/packages/OpenCvSharp-AnyCPU/
 
 The NuGet packages contain all native OpenCV libraries. You do not need to install OpenCV in advance.
@@ -13,7 +14,7 @@ Start Visual Studio (2012 or later). Create a new Console Application project.
 ### Installing OpenCvSharp via Nuget
 Open the **NuGet Package Manager** and search '_OpenCvSharp_'.
 
-![NuGet Package Manager](https://raw.github.com/shimat/opencvsharp/master/web/img/how-to-install-via-nuget/nuget_package_manager.png)
+![NuGet Package Manager](https://raw.githubusercontent.com/shimat/opencvsharp/master/web/img/how-to-install-via-nuget/nuget_package_manager.png)
 
 You can also use the **Package Manager Console**. Type in the following command.
 
