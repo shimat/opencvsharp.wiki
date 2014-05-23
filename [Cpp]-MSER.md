@@ -9,7 +9,7 @@ using (Mat dst = src.Clone())
     Point[][] contours = mser.Run(gray, null);   // MSER::operator()
     foreach (Point[] pts in contours)
     {
-        CvColor color = CvColor.Random();
+        Scalar color = Scalar.RandomColor();
         foreach (Point p in pts)
         {
             dst.Circle(p, 1, color);
