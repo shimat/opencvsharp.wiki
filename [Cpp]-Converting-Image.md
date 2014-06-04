@@ -9,5 +9,5 @@ Bitmap bitmap = OpenCvSharp.Extensions.BitmapConverter.ToBitmap(mat);
 ```c#
 Bitmap bitmap = new Bitmap("foobar.jpg");
 
-Mat mat= OpenCvSharp.Extensions.BitmapConverter.ToMat(bitmap);
+Mat mat = OpenCvSharp.Extensions.BitmapConverter.ToMat(bitmap);
 ```
