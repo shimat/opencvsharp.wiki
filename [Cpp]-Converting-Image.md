@@ -28,4 +28,6 @@ byte[] imageData = System.IO.File.ReadAllBytes("foobar.jpg");
 
 Mat colorMat = Mat.FromImageData(imageData, LoadMode.Color);
 Mat grayscaleMat = Mat.FromImageData(imageData, LoadMode.GrayScale);
+
+Mat alt = Cv2.ImDecode(imageData, LoadMode.GrayScale);
 ```
