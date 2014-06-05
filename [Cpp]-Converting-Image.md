@@ -1,11 +1,11 @@
-### Mat -> Bitmap
+### Mat -> System.Drawing.Bitmap
 ```c#
 Mat mat = new Mat("foobar.jpg", LoadMode.Color);
 
 Bitmap bitmap = OpenCvSharp.Extensions.BitmapConverter.ToBitmap(mat);
 ```
 
-### Bitmap -> Mat
+### System.Drawing.Bitmap -> Mat
 ```c#
 Bitmap bitmap = new Bitmap("foobar.jpg");
 
