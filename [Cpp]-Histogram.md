@@ -46,6 +46,6 @@ Source Image (gray scale)
 
 ![Source Image for Histogram](https://raw.githubusercontent.com/shimat/opencvsharp/master/web/img/cpp_histogram/lenna_grayscale.png)
 
-Destination Histogram
+Result Histogram
 
 ![Destination Histogram](https://raw.githubusercontent.com/shimat/opencvsharp/master/web/img/cpp_histogram/grayscale_histogram.png)
