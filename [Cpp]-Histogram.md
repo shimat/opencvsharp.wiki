@@ -1,5 +1,5 @@
 ```c#
-Mat src = Cv2.ImRead(FilePath.Lenna, LoadMode.GrayScale);
+Mat src = Cv2.ImRead("lenna.png", LoadMode.GrayScale);
 
 // Histogram view
 const int Width = 260, Height = 200;
