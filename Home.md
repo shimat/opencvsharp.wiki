@@ -4,6 +4,7 @@ Welcome to the OpenCvSharp Wiki!
 * [[How to Install via NuGet]]
 * [[Tutorial for Windows]]
 * [[Tutorial for Unix]]
+* [[Tutorial for Ubuntu 14.04]]
 * [[When Error Occurs]]
 
 ### Features
