@@ -2,18 +2,16 @@
 // Opens MP4 file (ffmpeg is probably needed)
 VideoCapture capture = new VideoCapture("aaa.mp4");
 
-int sleepTime = (int)Math.Round(1000 / capture.Fps);
+int sleepTime = (int) Math.Round(1000 / capture.Fps);
 
 using (Window window = new Window("capture"))
+using (Mat image = new Mat()) // Frame image buffer
 {
-    // Frame image buffer
-    Mat image = new Mat();
-
     // When the movie playback reaches end, Mat.data becomes NULL.
     while (true)
     {
         capture.Read(image); // same as cvQueryFrame
-        if(image.Empty())
+        if (image.Empty())
             break;
 
         window.ShowImage(image);
