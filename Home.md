@@ -12,18 +12,8 @@ Welcome to the OpenCvSharp Wiki!
 
 ### Samples
 Get sample programs from the [release page](https://github.com/shimat/opencvsharp/releases).
-#### C API
-* [[[C] Accessing Pixel]]
-* [[[C] Converting Image]]
-* [[[C] Display IplImage in PictureBox]]
-* [[[C] Blob Extraction]]
 
 #### C++ API
-C++ API samples require **OpenCvSharp.CPlusPlus.dll**.
-```c#
-using OpenCvSharp.CPlusPlus;
-```
-
 * [[[Cpp] Accessing Pixel]]
 * [[[Cpp] Converting Image]]
 * [[[Cpp] Solve Equation]]
@@ -38,3 +28,9 @@ using OpenCvSharp.CPlusPlus;
 * [[[Cpp] Star Detector]]
 * [[[Cpp] MSER]]
 * [[[Cpp] SIFT & SURF]]
+
+#### C API (obsolete)
+* [[[C] Accessing Pixel]]
+* [[[C] Converting Image]]
+* [[[C] Display IplImage in PictureBox]]
+* [[[C] Blob Extraction]]
