@@ -12,7 +12,7 @@ Copy "_OpenCvSharp.DebuggerVisualizers.dll_" to _&lt;My Documents&gt;\Visual Stu
 ***
 
 ### Using Debugger Visualizer
-#### IplImage
+#### IplImage / Mat
 When you are debugging your program, click the magnifier button. 
 ![IplImage DebuggerVisualizer 1](https://raw.github.com/shimat/opencvsharp/master/web/img/debugger-visualizer/iplimage_1.png)
 ![IplImage DebuggerVisualizer 2](https://raw.github.com/shimat/opencvsharp/master/web/img/debugger-visualizer/iplimage_2.png)
