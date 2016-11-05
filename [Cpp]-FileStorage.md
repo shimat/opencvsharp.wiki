@@ -27,7 +27,7 @@ mat: !!opencv-matrix
 
 # Read
 ```c#
-using (var fs = new FileStorage(fileName, FileStorage.Mode.Read))
+using (var fs = new FileStorage("foo.yml", FileStorage.Mode.Read))
 {
     int intValue = fs["iii"].ReadInt();
     double doubleValue = fs["ddd"].ReadDouble();
