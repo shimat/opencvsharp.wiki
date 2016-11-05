@@ -28,6 +28,7 @@ Get sample programs from the [release page](https://github.com/shimat/opencvshar
 * [[[Cpp] Star Detector]]
 * [[[Cpp] MSER]]
 * [[[Cpp] SIFT & SURF]]
+* [[[Cpp] FileStorage]]
 
 #### C API (obsolete)
 * [[[C] Accessing Pixel]]
