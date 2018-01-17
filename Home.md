@@ -24,10 +24,10 @@ Get sample programs from the [release page](https://github.com/shimat/opencvshar
 * [[ [Cpp] Video Writer]]
 * [[ [Cpp] Face Detection]]
 * [[ [Cpp] BRISK]]
-* [[ [Cpp] ORB & FREAK]]
+* [[ [Cpp] ORB and FREAK]]
 * [[ [Cpp] Star Detector]]
 * [[ [Cpp] MSER]]
-* [[ [Cpp] SIFT & SURF]]
+* [[ [Cpp] SIFT and SURF]]
 * [[ [Cpp] FileStorage]]
 
 #### C API (obsolete)
