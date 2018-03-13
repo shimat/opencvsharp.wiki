@@ -20,6 +20,7 @@ git clone https://github.com/shimat/opencvsharp.git
 #### Make
 Type the following code in a console: 
 ```
+cd opencvsharp/src
 cmake .
 make
 ```
