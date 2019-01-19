@@ -10,28 +10,22 @@ Welcome to the OpenCvSharp Wiki!
 ### Features
 * [[Debugger Visualizer]]
 
-### Samples
+### Sample programs
 Get sample programs from the [release page](https://github.com/shimat/opencvsharp/releases).
 
-#### C++ API
-* [[ [Cpp] Accessing Pixel]]
-* [[ [Cpp] Converting Image]]
-* [[ [Cpp] Solve Equation]]
-* [[ [Cpp] Histogram]]
-* [[ [Cpp] DFT]]
-* [[ [Cpp] Subdiv2D]]
-* [[ [Cpp] Capturing Video]]
-* [[ [Cpp] Video Writer]]
-* [[ [Cpp] Face Detection]]
-* [[ [Cpp] BRISK]]
-* [[ [Cpp] ORB and FREAK]]
-* [[ [Cpp] Star Detector]]
-* [[ [Cpp] MSER]]
-* [[ [Cpp] SIFT and SURF]]
-* [[ [Cpp] FileStorage]]
-
-#### C API (obsolete)
-* [[ [C] Accessing Pixel]]
-* [[ [C] Converting Image]]
-* [[ [C] Display IplImage in PictureBox]]
-* [[ [C] Blob Extraction]]
+#### Snippets
+* [[ Accessing Pixel]]
+* [[ Converting Image]]
+* [[ Solve Equation]]
+* [[ Histogram]]
+* [[ DFT]]
+* [[ Subdiv2D]]
+* [[ Capturing Video]]
+* [[ Video Writer]]
+* [[ Face Detection]]
+* [[ BRISK]]
+* [[ ORB and FREAK]]
+* [[ Star Detector]]
+* [[ MSER]]
+* [[ SIFT and SURF]]
+* [[ FileStorage]]
