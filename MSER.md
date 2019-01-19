@@ -5,7 +5,7 @@ using (Mat dst = src.Clone())
 {
     Cv2.CvtColor(src, gray, ColorConversion.BgrToGray);
 
-    MSER mser = new MSER();
+    MSER mser = MSER.Create();
     Point[][] contours = mser.Run(gray, null);   // MSER::operator()
     foreach (Point[] pts in contours)
     {
