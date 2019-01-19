@@ -1,6 +1,6 @@
 ```c#
 var gray = new Mat("lena.png", LoadMode.GrayScale);
-var detector = new StarDetector(45);
+var detector = StarDetector.Create(45);
 
 KeyPoint[] keypoints = detector.Run(gray);
 
