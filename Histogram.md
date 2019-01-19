@@ -29,8 +29,8 @@ for (int j = 0; j < hdims[0]; ++j)
 {
     int binW = (int)((double)Width / hdims[0]);
     render.Rectangle(
-        new Point(j * binW, render.Rows),
-        new Point((j + 1) * binW, render.Rows - (int)(hist.Get<float>(j))),
+        new Point(j * binW, render.Rows - (int)(hist.Get<float>(j))),
+        new Point((j + 1) * binW, render.Rows),
         color, 
         -1);
 }
