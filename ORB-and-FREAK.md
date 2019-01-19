@@ -1,10 +1,10 @@
 ```c#
 // ORB
-var orb = new ORB(1000);
+var orb = ORB.Create(1000);
 KeyPoint[] keypoints = orb.Detect(gray);
 
 // FREAK
-FREAK freak = new FREAK();
+FREAK freak = FREAK.Create();
 Mat freakDescriptors = new Mat();
 freak.Compute(gray, ref keypoints, freakDescriptors);
 
