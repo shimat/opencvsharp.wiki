@@ -39,7 +39,7 @@ for (int y = 0; y < mat.Height; y++)
 ```c#
 Mat mat = new Mat("lenna.png", LoadMode.Color);
 
-MatOfByte3 mat3 = new MatOfByte3(mat); // cv::Mat_<cv::Vec3b>
+var mat3 = new Mat<Vec3b>(mat); // cv::Mat_<cv::Vec3b>
 var indexer = mat3.GetIndexer();
 
 for (int y = 0; y < mat.Height; y++)
