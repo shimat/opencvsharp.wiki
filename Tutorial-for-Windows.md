@@ -3,7 +3,7 @@
 * http://schima.hatenablog.com/entry/2013/12/15/110513
 
 ### Installing OpenCV
-* Download pre-built OpenCV binaries from here: http://opencv.org/downloads.html
+* Download pre-built OpenCV binaries from here: https://opencv.org/releases/
 * See: http://docs.opencv.org/doc/tutorials/introduction/windows_install/windows_install.html#windows-installation
 
 ### Creating Visual Studio Project
