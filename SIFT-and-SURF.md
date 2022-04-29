@@ -20,7 +20,7 @@ DMatch[] matches = matcher.Match(descriptors1, descriptors2);
 Mat view = new Mat();
 Cv2.DrawMatches(src1, keypoints1, src2, keypoints2, matches, view);
 
-using (new Window("SURF matching", view, WindowFlags.AutoSize))
+using (new Window("SIFT matching", view, WindowFlags.AutoSize))
 {
     Cv2.WaitKey();
 }
