@@ -13,14 +13,14 @@ sift.DetectAndCompute(src1, null, out keypoints1, descriptors1);
 sift.DetectAndCompute(src2, null, out keypoints2, descriptors2);
 
 // Matching descriptor vectors with a brute force matcher
-BFMatcher matcher = new BFMatcher(NormType.L2, false);
+BFMatcher matcher = new BFMatcher(NormTypes.L2, false);
 DMatch[] matches = matcher.Match(descriptors1, descriptors2);
 
 // Draw matches
 Mat view = new Mat();
 Cv2.DrawMatches(src1, keypoints1, src2, keypoints2, matches, view);
 
-using (new Window("SIFT matching", WindowMode.AutoSize, view))
+using (new Window("SURF matching", view, WindowFlags.AutoSize))
 {
     Cv2.WaitKey();
 }
@@ -41,14 +41,14 @@ surf.DetectAndCompute(src1, null, out keypoints1, descriptors1);
 surf.DetectAndCompute(src2, null, out keypoints2, descriptors2);
 
 // Matching descriptor vectors with a brute force matcher
-BFMatcher matcher = new BFMatcher(NormType.L2, false);
+BFMatcher matcher = new BFMatcher(NormTypes.L2, false);
 DMatch[] matches = matcher.Match(descriptors1, descriptors2);
 
 // Draw matches
 Mat view = new Mat();
 Cv2.DrawMatches(src1, keypoints1, src2, keypoints2, matches, view);
 
-using (new Window("SURF matching", WindowMode.AutoSize, view))
+using (new Window("SURF matching", view, WindowFlags.AutoSize))
 {
     Cv2.WaitKey();
 }
