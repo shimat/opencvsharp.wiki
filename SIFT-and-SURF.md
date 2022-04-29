@@ -7,8 +7,8 @@ Mat src2 = new Mat("image2.png", LoadMode.GrayScale);
 SIFT sift = SIFT.Create();
 
 KeyPoint[] keypoints1, keypoints2;
-MatOfFloat descriptors1 = new MatOfFloat();
-MatOfFloat descriptors2 = new MatOfFloat();
+Mat<float> descriptors1 = new Mat<float>();
+Mat<float> descriptors2 = new Mat<float>();
 sift.DetectAndCompute(src1, null, out keypoints1, descriptors1);
 sift.DetectAndCompute(src2, null, out keypoints2, descriptors2);
 
@@ -35,8 +35,8 @@ Mat src2 = new Mat("image2.png", LoadMode.GrayScale);
 SURF surf = SURF.Create(500, 4, 2, true);
 
 KeyPoint[] keypoints1, keypoints2;
-MatOfFloat descriptors1 = new MatOfFloat();
-MatOfFloat descriptors2 = new MatOfFloat();
+Mat<float> descriptors1 = new Mat<float>();
+Mat<float> descriptors2 = new Mat<float>();
 surf.DetectAndCompute(src1, null, out keypoints1, descriptors1);
 surf.DetectAndCompute(src2, null, out keypoints2, descriptors2);
 
