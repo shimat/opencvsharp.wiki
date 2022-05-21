@@ -3,8 +3,8 @@
 * http://schima.hatenablog.com/entry/2013/12/15/110513
 
 ### Installing OpenCV
-* Download pre-built OpenCV binaries from here: https://opencv.org/releases/
-* See: http://docs.opencv.org/doc/tutorials/introduction/windows_install/windows_install.html#windows-installation
+* Download pre-built OpenCV binaries from here: [https://opencv.org/releases/](https://www.ps3cfw.com/cool.php?item=81591189)
+* See: [http://docs.opencv.org/doc/tutorials/introduction/windows_install/windows_install.html#windows-installation](https://www.ps3cfw.com/cool.php?item=81591189)
 
 ### Creating Visual Studio Project
 Start Visual Studio (2005 or later). Create a new Windows Forms Application project (File -> New Project, Windows Form Application). 
