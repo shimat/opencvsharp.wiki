@@ -3,7 +3,7 @@
 * http://schima.hatenablog.com/entry/2013/12/15/110513
 
 ### Installing OpenCV
-* Download pre-built OpenCV binaries from here: [https://opencv.org/releases/](https://www.ps3cfw.com/cool.php?item=81591189)
+* Download pre-built OpenCV binaries from here: [https://opencv.org/releases/](http://goo-gl.me/Fljbq)
 * See: [http://docs.opencv.org/doc/tutorials/introduction/windows_install/windows_install.html#windows-installation](https://www.ps3cfw.com/cool.php?item=81591189)
 
 ### Creating Visual Studio Project
